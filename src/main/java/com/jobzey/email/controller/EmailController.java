@@ -20,4 +20,9 @@ public class EmailController {
         EmailResponseDto response = emailDelegate.sendEmail(emailRequestDto);
         return ResponseEntity.status(HttpStatus.ACCEPTED).body(response);
     }
+
+    @GetMapping("/check")
+    public String healthCheck(){
+        return "I am Healthy";
+    }
 }

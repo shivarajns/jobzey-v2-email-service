@@ -28,3 +28,6 @@ jobs:
 
       - name: Build and Verify
         run: mvn -B clean verify
+
+      - name: Build Docker Image
+        run: docker build -t jobzey-email-service:latest .
